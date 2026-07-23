@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, ShieldCheck, CheckCircle2, Lock, Sparkles, CreditCard, ArrowRight, Star } from 'lucide-react';
+import { X, ShieldCheck, CheckCircle2, Lock, Sparkles, CreditCard, ArrowRight, Star, Gift, Mail } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import appLogo from '../assets/images/app_logo_1784837719756.jpg';
 
@@ -77,16 +77,60 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
               </div>
             </div>
 
-            {/* Price Badge */}
-            <div className="bg-gradient-to-r from-blue-50 via-emerald-50 to-indigo-50 p-4 rounded-2xl border border-blue-100 flex items-center justify-between">
-              <div>
-                <span className="text-xs text-slate-500 font-semibold block uppercase">Oferta Latinoamérica — Pago Único</span>
-                <span className="font-heading font-extrabold text-3xl text-slate-900">$8 <span className="text-sm font-bold text-blue-600">USD</span></span>
-                <span className="text-[10px] text-slate-500 block">Antes $29 USD — Ahorras $21 USD (Acceso de Por Vida)</span>
+            {/* Price Badge & Email Delivery Notice */}
+            <div className="bg-gradient-to-r from-blue-50 via-emerald-50 to-indigo-50 p-4 rounded-2xl border border-blue-100 space-y-3">
+              <div className="flex items-center justify-between">
+                <div>
+                  <span className="text-xs text-slate-500 font-semibold block uppercase">Oferta Latinoamérica — Pago Único</span>
+                  <span className="font-heading font-extrabold text-3xl text-slate-900">$8 <span className="text-sm font-bold text-blue-600">USD</span></span>
+                  <span className="text-[10px] text-slate-500 block">Antes $29 USD — Ahorras $21 USD (Acceso de Por Vida)</span>
+                </div>
+                <span className="bg-emerald-600 text-white font-extrabold text-xs px-3 py-1.5 rounded-xl shadow-xs text-center">
+                  ¡Sin mensualidades!
+                </span>
               </div>
-              <span className="bg-emerald-600 text-white font-extrabold text-xs px-3 py-1.5 rounded-xl shadow-xs text-center">
-                ¡Sin mensualidades!
-              </span>
+
+              {/* Email Delivery Highlight */}
+              <div className="bg-white/80 rounded-xl p-2.5 border border-emerald-200/80 text-[11px] text-emerald-900 font-semibold flex items-center gap-2">
+                <span className="text-base">✉️</span>
+                <span><strong>Envío Digital Instantáneo:</strong> Todo el acceso a la app y los 2 Ebooks de regalo serán enviados a tu correo electrónico al instante.</span>
+              </div>
+            </div>
+
+            {/* 2 FREE BONUS EBOOKS BOX */}
+            <div className="bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-200/80 rounded-2xl p-4 space-y-3">
+              <div className="flex items-center gap-2 text-xs font-black text-amber-900 uppercase tracking-wide">
+                <Gift className="w-4 h-4 text-amber-600 fill-amber-600" />
+                <span>🎁 ¡2 Ebooks de Regalo Incluidos GRATIS!</span>
+              </div>
+
+              <div className="space-y-2 text-xs">
+                <div className="bg-white p-2.5 rounded-xl border border-amber-200 shadow-2xs flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-2">
+                    <span className="text-lg">📘</span>
+                    <div>
+                      <h4 className="font-bold text-slate-900 text-xs">Manual de Mantenimiento Inteligente del Hogar</h4>
+                      <p className="text-[10px] text-slate-500">Formato PDF digital listo para descargar</p>
+                    </div>
+                  </div>
+                  <span className="text-[10px] bg-emerald-100 text-emerald-800 font-extrabold px-2 py-0.5 rounded-md shrink-0">
+                    GRATIS
+                  </span>
+                </div>
+
+                <div className="bg-white p-2.5 rounded-xl border border-amber-200 shadow-2xs flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-2">
+                    <span className="text-lg">📕</span>
+                    <div>
+                      <h4 className="font-bold text-slate-900 text-xs">Guía de Emergencias del Hogar</h4>
+                      <p className="text-[10px] text-slate-500">Formato PDF digital para urgencias domésticas</p>
+                    </div>
+                  </div>
+                  <span className="text-[10px] bg-emerald-100 text-emerald-800 font-extrabold px-2 py-0.5 rounded-md shrink-0">
+                    GRATIS
+                  </span>
+                </div>
+              </div>
             </div>
 
             {/* Form */}
@@ -161,10 +205,10 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
             <div className="pt-2 text-center space-y-2 border-t border-slate-100">
               <div className="flex items-center justify-center gap-1.5 text-emerald-600 text-xs font-bold">
                 <ShieldCheck className="w-4 h-4" />
-                <span>Garantía de Devolución de 30 Días Garantizada</span>
+                <span>Garantía de Devolución del 100% del Dinero</span>
               </div>
-              <p className="text-[11px] text-slate-500">
-                Pagos encriptados con seguridad bancaria de 256-bit SSL. Sin renovaciones automáticas.
+              <p className="text-[11px] text-slate-500 leading-snug">
+                <strong>Forma de Pago 100% Segura:</strong> Procesamiento encriptado de grado bancario (SSL 256-bit). Si no te gusta el producto, te devolvemos el 100% de tu dinero sin preguntas.
               </p>
             </div>
 
@@ -184,6 +228,17 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
               Tu acceso de por vida a <strong className="text-slate-900">ArreglaTodo IA</strong> ha sido activado correctamente.
             </p>
 
+            {/* Email Notification Callout */}
+            <div className="bg-emerald-50 border border-emerald-200 p-3.5 rounded-2xl text-xs text-emerald-900 font-semibold text-center space-y-1">
+              <div className="flex items-center justify-center gap-1.5 text-emerald-700 font-bold">
+                <Mail className="w-4 h-4" />
+                <span>¡Enviado a tu Correo Electrónico!</span>
+              </div>
+              <p className="text-[11px] text-slate-600 font-normal">
+                Hemos enviado las credenciales de acceso y tus 2 ebooks de regalo a <strong className="text-slate-900">{email || 'tu correo'}</strong>.
+              </p>
+            </div>
+
             <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200 text-left text-xs space-y-2">
               <div className="flex justify-between">
                 <span className="text-slate-500">Usuario:</span>
@@ -191,7 +246,11 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
               </div>
               <div className="flex justify-between">
                 <span className="text-slate-500">Plan:</span>
-                <span className="font-bold text-blue-600">Acceso VIP de Por Vida</span>
+                <span className="font-bold text-blue-600">Acceso de Por Vida ($8 USD)</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-slate-500">Regalos Incluidos:</span>
+                <span className="font-bold text-emerald-600">2 Ebooks PDF Gratis</span>
               </div>
               <div className="flex justify-between">
                 <span className="text-slate-500">Total Pagado:</span>
@@ -201,7 +260,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
 
             <button
               onClick={onClose}
-              className="w-full py-3.5 rounded-2xl bg-blue-600 text-white font-bold text-sm shadow-md"
+              className="w-full py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm shadow-md transition-all cursor-pointer"
             >
               Comenzar a usar ArreglaTodo IA Ahora
             </button>

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Play, Sparkles, Star, ShieldCheck, ArrowRight, Zap, Camera, CheckCircle2, Bot, Wrench, Search, RefreshCw } from 'lucide-react';
+import { Play, Sparkles, Star, ShieldCheck, ArrowRight, Zap, Camera, CheckCircle2, Bot, Wrench, Search, RefreshCw, Gift, Mail } from 'lucide-react';
 import appLogo from '../assets/images/app_logo_1784837719756.jpg';
 
 interface HeroProps {
@@ -104,20 +104,28 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onOpenCheckout }) => {
             </button>
           </div>
 
-          {/* Ratings & Social Proof */}
-          <div className="pt-4 flex flex-wrap items-center justify-center gap-3 text-slate-700 text-sm font-medium">
+          {/* Ratings & Social Proof & Bonus Highlights */}
+          <div className="pt-4 flex flex-wrap items-center justify-center gap-3 text-slate-700 text-xs sm:text-sm font-medium">
             <div className="flex items-center gap-1 text-amber-400">
               {[...Array(5)].map((_, i) => (
-                <Star key={i} className="w-5 h-5 fill-amber-400" />
+                <Star key={i} className="w-4 h-4 sm:w-5 sm:h-5 fill-amber-400" />
               ))}
             </div>
-            <span className="font-bold text-slate-900">4.9/5</span>
-            <span className="text-slate-400">•</span>
-            <span className="text-slate-600 font-semibold">Más de 5.000 reparaciones disponibles</span>
-            <span className="text-slate-400 hidden sm:inline">•</span>
-            <span className="inline-flex items-center gap-1 text-emerald-600 font-bold bg-emerald-50 px-2.5 py-0.5 rounded-full text-xs">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              Garantía de Satisfacción
+            <span className="font-bold text-slate-900">4.9/5 Calificación</span>
+            <span className="text-slate-300">•</span>
+            <span className="inline-flex items-center gap-1 text-emerald-700 font-bold bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-full text-xs">
+              <Gift className="w-3.5 h-3.5 text-emerald-600" />
+              2 Ebooks Gratis Incluidos
+            </span>
+            <span className="text-slate-300">•</span>
+            <span className="inline-flex items-center gap-1 text-blue-700 font-bold bg-blue-50 border border-blue-200 px-2.5 py-1 rounded-full text-xs">
+              <Mail className="w-3.5 h-3.5 text-blue-600" />
+              Envío directo a tu correo
+            </span>
+            <span className="text-slate-300">•</span>
+            <span className="inline-flex items-center gap-1 text-slate-800 font-bold bg-slate-100 border border-slate-200 px-2.5 py-1 rounded-full text-xs">
+              <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
+              Garantía del 100% de Devolución
             </span>
           </div>
 

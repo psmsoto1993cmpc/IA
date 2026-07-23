@@ -8,6 +8,7 @@ import { Categories } from './components/Categories';
 import { Comparison } from './components/Comparison';
 import { Testimonials } from './components/Testimonials';
 import { Faq } from './components/Faq';
+import { BonusSection } from './components/BonusSection';
 import { CtaSection } from './components/CtaSection';
 import { Footer } from './components/Footer';
 import { DemoModal } from './components/DemoModal';
@@ -68,7 +69,10 @@ export default function App() {
         {/* Section 8: Preguntas frecuentes */}
         <Faq onOpenCheckout={handleOpenCheckout} />
 
-        {/* Section 9: Gran llamada a la acción */}
+        {/* Section 9: 2 Ebooks de regalo + Garantía + Envío por Correo */}
+        <BonusSection onOpenCheckout={handleOpenCheckout} />
+
+        {/* Section 10: Gran llamada a la acción */}
         <CtaSection onOpenCheckout={handleOpenCheckout} />
       </main>
 

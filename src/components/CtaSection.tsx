@@ -49,7 +49,19 @@ export const CtaSection: React.FC<CtaSectionProps> = ({ onOpenCheckout }) => {
           <ul className="space-y-2.5 text-left text-xs sm:text-sm text-slate-200">
             <li className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>Acceso ilimitado de por vida (Sin mensualidades)</span>
+              <span>Acceso ilimitado de por vida (Pago único de $8 USD)</span>
+            </li>
+            <li className="flex items-center gap-2">
+              <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+              <span><strong>Envío directo a tu correo electrónico</strong> al instante</span>
+            </li>
+            <li className="flex items-center gap-2">
+              <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+              <span>🎁 <strong>Ebook Gratis #1:</strong> Manual de Mantenimiento Inteligente del Hogar</span>
+            </li>
+            <li className="flex items-center gap-2">
+              <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+              <span>🎁 <strong>Ebook Gratis #2:</strong> Guía de Emergencias del Hogar</span>
             </li>
             <li className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -57,11 +69,7 @@ export const CtaSection: React.FC<CtaSectionProps> = ({ onOpenCheckout }) => {
             </li>
             <li className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>Base de datos con +5,000 manuales optimizados</span>
-            </li>
-            <li className="flex items-center gap-2">
-              <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>Actualizaciones semanales gratuitas</span>
+              <span>Forma de pago 100% segura + Garantía del 100% de devolución</span>
             </li>
           </ul>
 
@@ -86,9 +94,9 @@ export const CtaSection: React.FC<CtaSectionProps> = ({ onOpenCheckout }) => {
             <ShieldCheck className="w-7 h-7" />
           </div>
           <div className="text-center sm:text-left">
-            <h4 className="font-heading font-bold text-white text-base">Garantía de Satisfacción de 30 Días</h4>
+            <h4 className="font-heading font-bold text-white text-base">Garantía del 100% de Devolución de tu Dinero</h4>
             <p className="text-xs text-slate-300 mt-0.5">
-              Si en tus primeros 30 días sientes que ArreglaTodo IA no te ayudó a reparar al menos una cosa o no quedas satisfecho, te devolvemos el 100% de tu dinero sin preguntas.
+              Prueba ArreglaTodo IA sin ningún riesgo. Si no te gusta el producto por cualquier motivo, te devolvemos el 100% de tu dinero de manera inmediata y sin preguntas.
             </p>
           </div>
         </div>

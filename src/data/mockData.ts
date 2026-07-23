@@ -276,6 +276,26 @@ export const FAQS_DATA: FaqItem[] = [
     answer: 'El precio especial de oferta es de solo $8 USD (dólares) en un pago único de por vida. No hay suscripciones mensuales ni cargos ocultos. Pagas $8 USD una sola vez y obtienes acceso permanente para siempre.'
   },
   {
+    id: 'faq-delivery',
+    question: '¿Cómo y dónde recibiré mi compra y mis regalos?',
+    answer: 'Todo será enviado instantáneamente a tu correo electrónico. Tras realizar el pago de $8 USD, recibirás un correo con tu enlace de acceso a ArreglaTodo IA más los enlaces de descarga directa para tus 2 Ebooks de regalo ("Manual de Mantenimiento Inteligente del Hogar" y "Guía de Emergencias del Hogar").'
+  },
+  {
+    id: 'faq-bonuses',
+    question: '¿Qué incluyen los 2 Ebooks de regalo gratis?',
+    answer: 'Incluye 2 manuales digitales PDF completos: 1) "Manual de Mantenimiento Inteligente del Hogar" con el calendario preventivo para evitar averías costosas; y 2) "Guía de Emergencias del Hogar" con los protocolos paso a paso para actuar en los primeros 3 minutos de fugas, cortes eléctricos u olores a gas.'
+  },
+  {
+    id: 'faq-guarantee',
+    question: '¿Cómo funciona la Garantía de Devolución del 100% del dinero?',
+    answer: 'Tu compra es 100% libre de riesgo. Si compras el producto y sientes que no es para ti, no estás conforme o simplemente no te gusta, te devolvemos el 100% de tu dinero de manera inmediata y sin hacer preguntas.'
+  },
+  {
+    id: 'faq-security',
+    question: '¿La forma de pago es totalmente segura?',
+    answer: 'Sí, la forma de pago es 100% segura. Utilizamos procesamiento encriptado con tecnología de seguridad SSL de 256 bits (la misma que usan los bancos). Puedes pagar de manera confiable con tarjetas de crédito, débito o PayPal.'
+  },
+  {
     id: 'faq-latam',
     question: '¿Está disponible en mi país de Latinoamérica?',
     answer: '¡Sí! ArreglaTodo IA está disponible para toda Latinoamérica (México, Colombia, Chile, Argentina, Perú, Ecuador, Guatemala, Bolivia, Costa Rica, Panamá, Uruguay, República Dominicana, El Salvador, Honduras y más). Puedes pagar en tu moneda local equivalente a $8 USD a través de tarjeta de crédito/débito o PayPal.'
@@ -294,16 +314,6 @@ export const FAQS_DATA: FaqItem[] = [
     id: 'faq-3',
     question: '¿Qué tipo de reparaciones incluye?',
     answer: 'Cubre más de 5,000 tipos de reparaciones en electrodomésticos (lavadoras, refrigeradores, microondas), plomería, electricidad doméstica, mecánica automotriz básica, electrónica y gadgets, mobiliario, carpintería, aire acondicionado y herramientas de jardín.'
-  },
-  {
-    id: 'faq-4',
-    question: '¿Necesito Internet?',
-    answer: 'Para consultar nuevos diagnósticos en tiempo real y analizar fotografías se requiere conexión a internet (Wi-Fi o datos móviles). Sin embargo, la aplicación te permite guardar tus guías favoritas y listas de verificación de emergencia para consultarlas sin conexión.'
-  },
-  {
-    id: 'faq-5',
-    question: '¿Cómo recibo la aplicación?',
-    answer: 'Inmediatamente después de completar tu compra, recibirás un correo electrónico seguro con tus credenciales de acceso instantáneo y el enlace para ingresar a tu cuenta sin esperas.'
   },
   {
     id: 'faq-6',

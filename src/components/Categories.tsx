@@ -83,7 +83,7 @@ export const Categories: React.FC<CategoriesProps> = ({ onOpenDemoCategory }) =>
               </div>
 
               <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-600 group-hover:text-blue-700">
-                <span>Diagnosticar {cat.name}</span>
+                <span>Ver capturas de {cat.name}</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>
             </div>

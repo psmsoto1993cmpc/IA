@@ -70,11 +70,16 @@ export const Footer: React.FC = () => {
           <div className="space-y-3">
             <h4 className="font-heading font-bold text-white text-sm">Soporte & Contacto</h4>
             <p className="text-xs text-slate-400">
-              ¿Tienes problemas o dudas con tu cuenta? Nuestro equipo responde las 24 horas.
+              ¿Tienes problemas, dudas o consultas con tu compra? Escríbenos directamente:
             </p>
-            <div className="bg-slate-900 p-3 rounded-xl border border-slate-800 text-xs">
-              <p className="font-bold text-slate-200">contacto@arreglatodo.ia</p>
-              <p className="text-[10px] text-emerald-400 mt-0.5">Soporte técnico activo 24/7</p>
+            <div className="bg-slate-900 p-3 rounded-xl border border-slate-800 text-xs space-y-1">
+              <a 
+                href="mailto:soporte.arreglatodoia@gmail.com" 
+                className="font-bold text-blue-400 hover:text-blue-300 underline block break-all transition-colors"
+              >
+                soporte.arreglatodoia@gmail.com
+              </a>
+              <p className="text-[10px] text-emerald-400 font-semibold">Soporte técnico y atención activa 24/7</p>
             </div>
           </div>
 

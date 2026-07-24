@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowRight, Play, Sparkles } from 'lucide-react';
+import { Menu, X, ArrowRight, Play, Sparkles, Image as ImageIcon } from 'lucide-react';
 import appLogo from '../assets/images/app_logo_1784837719756.jpg';
 
 interface HeaderProps {
@@ -89,13 +89,13 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDemo, onOpenCheckout }) =>
 
           {/* Action CTA Buttons */}
           <div className="hidden sm:flex items-center gap-3">
-            <button
-              onClick={onOpenDemo}
+            <a
+              href="#pantallas"
               className="px-4 py-2 rounded-xl text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200/80 hover:text-slate-900 transition-all flex items-center gap-1.5 cursor-pointer"
             >
-              <Play className="w-3.5 h-3.5 fill-slate-700 text-slate-700" />
-              <span>Probar Demo</span>
-            </button>
+              <ImageIcon className="w-4 h-4 text-slate-700" />
+              <span>Ver Capturas Reales</span>
+            </a>
 
             <button
               onClick={onOpenCheckout}
@@ -139,16 +139,14 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDemo, onOpenCheckout }) =>
               ))}
             </div>
             <div className="pt-2 border-t border-slate-100 flex flex-col gap-2">
-              <button
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  onOpenDemo();
-                }}
+              <a
+                href="#pantallas"
+                onClick={() => setMobileMenuOpen(false)}
                 className="w-full py-3 rounded-xl text-sm font-semibold text-slate-700 bg-slate-100 flex items-center justify-center gap-2"
               >
-                <Play className="w-4 h-4 fill-slate-700" />
-                Ver demostración
-              </button>
+                <ImageIcon className="w-4 h-4 text-slate-700" />
+                Ver capturas reales de la App
+              </a>
               <button
                 onClick={() => {
                   setMobileMenuOpen(false);

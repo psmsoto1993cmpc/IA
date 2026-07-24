@@ -88,13 +88,13 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDemo }) => {
 
         {/* Interactive Try Button */}
         <div className="mt-14 text-center">
-          <button
-            onClick={onOpenDemo}
+          <a
+            href="#pantallas"
             className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm shadow-md shadow-blue-500/20 hover:shadow-lg transition-all cursor-pointer"
           >
-            <span>Probar simulación de los 4 pasos ahora</span>
+            <span>Ver imágenes reales de la aplicación</span>
             <ArrowRight className="w-4 h-4" />
-          </button>
+          </a>
         </div>
 
       </div>

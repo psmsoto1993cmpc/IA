@@ -106,6 +106,35 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDemo }) => {
           ))}
         </div>
 
+        {/* Continuous Updates Banner */}
+        <div className="mt-12 bg-gradient-to-r from-blue-900 via-slate-900 to-indigo-950 rounded-3xl p-6 sm:p-8 text-white border border-blue-800/60 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
+          
+          <div className="flex items-start gap-4 text-left relative z-10">
+            <div className="w-12 h-12 rounded-2xl bg-blue-500/20 border border-blue-400/30 text-blue-300 flex items-center justify-center shrink-0 shadow-inner">
+              <span className="text-2xl animate-spin-slow">🔄</span>
+            </div>
+            <div className="space-y-1">
+              <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs font-bold uppercase tracking-wider">
+                Garantía de Evolución Continua
+              </div>
+              <h3 className="font-heading font-extrabold text-xl sm:text-2xl text-white">
+                La aplicación se actualiza constantemente sin costo extra
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
+                Al realizar tu pago único de $8 USD recibes <strong className="text-white">acceso de por vida</strong>. Nuestra base de datos y modelo de inteligencia artificial se renuevan semanalmente agregando nuevos diagnósticos, nuevos modelos de electrodomésticos y mejoras continuas en las instrucciones paso a paso.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="#pantallas"
+            className="px-6 py-3 rounded-2xl bg-white text-slate-950 hover:bg-slate-100 font-extrabold text-xs uppercase tracking-wider transition-all shadow-lg shrink-0 cursor-pointer hover:scale-105 relative z-10"
+          >
+            Ver Capturas de la Aplicación
+          </a>
+        </div>
+
       </div>
     </section>
   );

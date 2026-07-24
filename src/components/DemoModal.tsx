@@ -131,12 +131,12 @@ export const DemoModal: React.FC<DemoModalProps> = ({ isOpen, onClose, onOpenChe
             />
             <div>
               <div className="flex items-center gap-2">
-                <h3 className="font-heading font-bold text-sm sm:text-base text-white">Demostración Interactiva de la App</h3>
+                <h3 className="font-heading font-bold text-sm sm:text-base text-white">Vista e Imágenes Referenciales de la App</h3>
                 <span className="text-[10px] bg-blue-500/20 text-blue-400 font-bold px-2 py-0.5 rounded-full border border-blue-500/30">
                   ArreglaTodo IA
                 </span>
               </div>
-              <p className="text-[11px] sm:text-xs text-slate-400">Interactúa directamente con la interfaz móvil oficial de ArreglaTodo IA</p>
+              <p className="text-[11px] sm:text-xs text-slate-400">Capturas de pantalla reales e interfaz de usuario de ArreglaTodo IA</p>
             </div>
           </div>
 

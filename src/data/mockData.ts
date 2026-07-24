@@ -205,7 +205,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     id: 't1',
     name: 'Carlos Mendoza',
     role: 'Propietario de Casa',
-    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200',
+    avatar: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=200',
     stars: 5,
     comment: '¡Mi lavadora dejó de centrifugar un domingo! El técnico me pedía $180 USD solo por la visita. Subí una foto con ArreglaTodo IA y en 10 minutos limpié el filtro obstruido. ¡Increíble ahorro!',
     repairTag: 'Lavadora Samsung',
@@ -249,7 +249,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     id: 't5',
     name: 'Miguel Ángel Torres',
     role: 'Arquitecto',
-    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200',
+    avatar: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=200',
     stars: 5,
     comment: 'La función de escanear fotografías para identificar cables y componentes me dejó con la boca abierta. Le mostré un panel antiguo y me identificó los fusibles quemados.',
     repairTag: 'Escanear Panel Eléctrico',
@@ -314,6 +314,11 @@ export const FAQS_DATA: FaqItem[] = [
     id: 'faq-3',
     question: '¿Qué tipo de reparaciones incluye?',
     answer: 'Cubre más de 5,000 tipos de reparaciones en electrodomésticos (lavadoras, refrigeradores, microondas), plomería, electricidad doméstica, mecánica automotriz básica, electrónica y gadgets, mobiliario, carpintería, aire acondicionado y herramientas de jardín.'
+  },
+  {
+    id: 'faq-support-contact',
+    question: '¿A qué correo puedo escribir si tengo alguna duda o consulta?',
+    answer: 'Puedes escribirnos directamente a nuestro correo oficial de soporte: soporte.arreglatodoia@gmail.com. Nuestro equipo de atención responde activamente para resolver cualquier duda antes o después de tu compra.'
   },
   {
     id: 'faq-6',

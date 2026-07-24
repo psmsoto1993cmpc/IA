@@ -45,11 +45,11 @@ export const AppScreenshowcase: React.FC<AppScreenshowcaseProps> = ({ onOpenDemo
           </div>
 
           <h2 className="font-heading font-extrabold text-3xl sm:text-4xl md:text-5xl text-slate-900 tracking-tight">
-            Explora la Interfaz de <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">ArreglaTodo IA</span>
+            Imágenes Referenciales y Capturas Reales de <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">ArreglaTodo IA</span>
           </h2>
 
           <p className="text-slate-600 text-base sm:text-lg font-normal">
-            Diseño minimalista estilo Apple, intuitivo y sin distracciones para guiarte en el lugar exacto donde trabajas.
+            Conoce cada pantalla de la interfaz de usuario de ArreglaTodo IA exactamente como la verás al obtener tu acceso.
           </p>
         </div>
 
@@ -94,13 +94,10 @@ export const AppScreenshowcase: React.FC<AppScreenshowcaseProps> = ({ onOpenDemo
               </p>
             </div>
 
-            <button
-              onClick={onOpenDemo}
-              className="px-4 py-2 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-500 transition-colors flex items-center gap-1.5 self-start sm:self-auto cursor-pointer"
-            >
-              <span>Probar esta pantalla</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </button>
+            <div className="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-800 border border-slate-700 flex items-center gap-1.5 self-start sm:self-auto">
+              <Camera className="w-3.5 h-3.5 text-blue-400" />
+              <span>Captura de Pantalla Real</span>
+            </div>
           </div>
 
           {/* Screen Content Renderers */}

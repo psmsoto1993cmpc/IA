@@ -93,15 +93,15 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onOpenCheckout }) => {
               <ArrowRight className="w-5 h-5" />
             </button>
 
-            <button
-              onClick={onOpenDemo}
+            <a
+              href="#pantallas"
               className="w-full sm:w-auto px-7 py-4 rounded-2xl text-base font-semibold text-slate-800 bg-white hover:bg-slate-50 border border-slate-200/90 shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2.5 cursor-pointer"
             >
               <div className="w-7 h-7 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
-                <Play className="w-3.5 h-3.5 fill-blue-600 ml-0.5" />
+                <Camera className="w-3.5 h-3.5 text-blue-600" />
               </div>
-              <span>▶ Ver demostración</span>
-            </button>
+              <span>📸 Ver Capturas Reales</span>
+            </a>
           </div>
 
           {/* Ratings & Social Proof & Bonus Highlights */}
@@ -126,6 +126,11 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onOpenCheckout }) => {
             <span className="inline-flex items-center gap-1 text-slate-800 font-bold bg-slate-100 border border-slate-200 px-2.5 py-1 rounded-full text-xs">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
               Garantía del 100% de Devolución
+            </span>
+            <span className="text-slate-300">•</span>
+            <span className="inline-flex items-center gap-1 text-indigo-700 font-bold bg-indigo-50 border border-indigo-200 px-2.5 py-1 rounded-full text-xs">
+              <RefreshCw className="w-3.5 h-3.5 text-indigo-600 animate-spin-slow" />
+              Actualizaciones Constantes de IA de Por Vida
             </span>
           </div>
 
@@ -216,12 +221,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onOpenCheckout }) => {
                     )}
                   </button>
 
-                  <button
-                    onClick={onOpenDemo}
+                  <a
+                    href="#pantallas"
                     className="w-full py-2 rounded-xl text-xs text-blue-300 hover:text-white font-medium text-center transition-colors flex items-center justify-center gap-1"
                   >
-                    Abrir demostración completa interactiva <ArrowRight className="w-3 h-3" />
-                  </button>
+                    Ver capturas de pantalla de la aplicación <ArrowRight className="w-3 h-3" />
+                  </a>
                 </div>
               </div>
 
@@ -315,12 +320,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onOpenCheckout }) => {
                     <CheckCircle2 className="w-3.5 h-3.5" />
                     Incluye Alertas de Seguridad & Lista de Materiales
                   </span>
-                  <button
-                    onClick={onOpenDemo}
+                  <a
+                    href="#pantallas"
                     className="text-blue-400 hover:text-blue-300 font-bold underline cursor-pointer"
                   >
-                    Ver guía completa →
-                  </button>
+                    Ver capturas reales de la app →
+                  </a>
                 </div>
 
               </div>

@@ -74,23 +74,31 @@ export const Faq: React.FC<FaqProps> = ({ onOpenCheckout }) => {
         </div>
 
         {/* Support CTA Footer */}
-        <div className="mt-12 text-center bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-3 text-left">
-            <div className="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center shrink-0">
-              <MessageCircle className="w-5 h-5" />
+        <div className="mt-12 text-center bg-blue-50/60 rounded-2xl p-6 border border-blue-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="flex items-center gap-3.5 text-left">
+            <div className="w-11 h-11 rounded-2xl bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+              <MessageCircle className="w-6 h-6" />
             </div>
-            <div>
-              <p className="font-bold text-slate-900 text-sm">¿Tienes alguna pregunta adicional?</p>
-              <p className="text-xs text-slate-500">Nuestro equipo técnico te responde en menos de 15 minutos.</p>
+            <div className="space-y-0.5">
+              <p className="font-bold text-slate-900 text-sm">¿Tienes alguna duda o consulta adicional?</p>
+              <p className="text-xs text-slate-600">
+                Escríbenos directamente a nuestro correo oficial: {' '}
+                <a 
+                  href="mailto:soporte.arreglatodoia@gmail.com" 
+                  className="font-extrabold text-blue-700 hover:underline inline-flex items-center gap-1"
+                >
+                  soporte.arreglatodoia@gmail.com
+                </a>
+              </p>
             </div>
           </div>
 
-          <button
-            onClick={onOpenCheckout}
-            className="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-500 transition-colors shadow-sm shrink-0 cursor-pointer"
+          <a
+            href="mailto:soporte.arreglatodoia@gmail.com"
+            className="px-5 py-2.5 rounded-xl text-xs font-bold text-blue-700 bg-white border border-blue-300 hover:bg-blue-100 transition-colors shadow-2xs shrink-0 cursor-pointer flex items-center gap-1.5"
           >
-            Obtener acceso ahora
-          </button>
+            ✉️ Contactar a Soporte
+          </a>
         </div>
 
       </div>

@@ -223,7 +223,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
                 <span>¡Enviado a tu Correo Electrónico!</span>
               </div>
               <p className="text-[11px] text-slate-600 font-normal">
-                Hemos enviado las credenciales de acceso y tus 2 ebooks de regalo a <strong className="text-slate-900">{email || 'tu correo'}</strong>.
+                Hemos enviado las credenciales de acceso y tus 2 ebooks de regalo a <strong className="text-slate-900">{email || 'tu correo'}</strong>. Ante cualquier duda, escríbenos a <a href="mailto:soporte.arreglatodoia@gmail.com" className="font-bold text-blue-600 hover:underline">soporte.arreglatodoia@gmail.com</a>.
               </p>
             </div>
 

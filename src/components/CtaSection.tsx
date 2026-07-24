@@ -69,6 +69,10 @@ export const CtaSection: React.FC<CtaSectionProps> = ({ onOpenCheckout }) => {
             </li>
             <li className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+              <span>🔄 <strong>Actualizaciones constantes de IA:</strong> Nuevas funciones y guías de por vida sin cargos futuros</span>
+            </li>
+            <li className="flex items-center gap-2">
+              <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
               <span>Forma de pago 100% segura + Garantía del 100% de devolución</span>
             </li>
           </ul>

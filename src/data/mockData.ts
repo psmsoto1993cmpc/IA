@@ -278,12 +278,12 @@ export const FAQS_DATA: FaqItem[] = [
   {
     id: 'faq-delivery',
     question: '¿Cómo y dónde recibiré mi compra y mis regalos?',
-    answer: 'Todo será enviado instantáneamente a tu correo electrónico. Tras realizar el pago de $8 USD, recibirás un correo con tu enlace de acceso a ArreglaTodo IA más los enlaces de descarga directa para tus 2 Ebooks de regalo ("Manual de Mantenimiento Inteligente del Hogar" y "Guía de Emergencias del Hogar").'
+    answer: 'Todo será enviado instantáneamente a tu correo electrónico. Tras realizar el pago de $8 USD, recibirás un correo con tu enlace de acceso a ArreglaTodo IA más los enlaces de descarga directa para tus 2 Ebooks de regalo ("Kit de Emergencia: Guía Práctica para Tu Hogar" y "Plan Familiar de Emergencias").'
   },
   {
     id: 'faq-bonuses',
     question: '¿Qué incluyen los 2 Ebooks de regalo gratis?',
-    answer: 'Incluye 2 manuales digitales PDF completos: 1) "Manual de Mantenimiento Inteligente del Hogar" con el calendario preventivo para evitar averías costosas; y 2) "Guía de Emergencias del Hogar" con los protocolos paso a paso para actuar en los primeros 3 minutos de fugas, cortes eléctricos u olores a gas.'
+    answer: 'Incluye 2 manuales digitales PDF completos: 1) "Bono 1: Kit de Emergencia - Guía Práctica para Tu Hogar" con la lista de verificación para agua, alimentos, botiquín, iluminación y herramientas; y 2) "Bono 2: Plan Familiar de Emergencias" con la asignación de roles, rutas de evacuación, puntos de encuentro y teléfonos de urgencia.'
   },
   {
     id: 'faq-guarantee',

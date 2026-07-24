@@ -57,11 +57,11 @@ export const CtaSection: React.FC<CtaSectionProps> = ({ onOpenCheckout }) => {
             </li>
             <li className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>🎁 <strong>Ebook Gratis #1:</strong> Manual de Mantenimiento Inteligente del Hogar</span>
+              <span>🎁 <strong>Ebook Gratis #1:</strong> Kit de Emergencia - Guía Práctica para Tu Hogar</span>
             </li>
             <li className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>🎁 <strong>Ebook Gratis #2:</strong> Guía de Emergencias del Hogar</span>
+              <span>🎁 <strong>Ebook Gratis #2:</strong> Plan Familiar de Emergencias</span>
             </li>
             <li className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />

@@ -22,6 +22,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDemo, onOpenCheckout }) =>
   const navLinks = [
     { name: 'Ventajas', href: '#caracteristicas' },
     { name: 'Cómo Funciona', href: '#como-funciona' },
+    { name: '2 Ebooks Gratis', href: '#regalos-bonos' },
     { name: 'Pantallas', href: '#pantallas' },
     { name: 'Categorías', href: '#categorias' },
     { name: 'Comparativa', href: '#comparacion' },

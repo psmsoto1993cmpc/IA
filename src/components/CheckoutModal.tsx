@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { X, ShieldCheck, CheckCircle2, Lock, Sparkles, CreditCard, ArrowRight, Star, Gift, Mail } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import appLogo from '../assets/images/app_logo_1784837719756.jpg';
+import bono1Cover from '../assets/images/ebook_bono1_cover_1784908207651.jpg';
+import bono2Cover from '../assets/images/ebook_bono2_cover_1784908223499.jpg';
 
 interface CheckoutModalProps {
   isOpen: boolean;
@@ -91,12 +93,12 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
               </div>
 
               <div className="space-y-2 text-xs">
-                <div className="bg-white p-2.5 rounded-xl border border-amber-200 shadow-2xs flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-2">
-                    <span className="text-lg">📘</span>
+                <div className="bg-white p-2.5 rounded-xl border border-amber-200 shadow-2xs flex items-center justify-between gap-2.5">
+                  <div className="flex items-center gap-2.5">
+                    <img src={bono1Cover} alt="Cover Bono 1" referrerPolicy="no-referrer" className="w-10 h-13 object-cover rounded-md border border-red-300 shadow-xs shrink-0" />
                     <div>
-                      <h4 className="font-bold text-slate-900 text-xs">Manual de Mantenimiento Inteligente del Hogar</h4>
-                      <p className="text-[10px] text-slate-500">Formato PDF digital listo para descargar</p>
+                      <h4 className="font-extrabold text-slate-900 text-xs">KIT DE EMERGENCIA: Guía Práctica para Tu Hogar</h4>
+                      <p className="text-[10px] text-red-600 font-semibold">Preparados Hoy, Seguros Siempre (Ebook PDF)</p>
                     </div>
                   </div>
                   <span className="text-[10px] bg-emerald-100 text-emerald-800 font-extrabold px-2 py-0.5 rounded-md shrink-0">
@@ -104,12 +106,12 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
                   </span>
                 </div>
 
-                <div className="bg-white p-2.5 rounded-xl border border-amber-200 shadow-2xs flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-2">
-                    <span className="text-lg">📕</span>
+                <div className="bg-white p-2.5 rounded-xl border border-amber-200 shadow-2xs flex items-center justify-between gap-2.5">
+                  <div className="flex items-center gap-2.5">
+                    <img src={bono2Cover} alt="Cover Bono 2" referrerPolicy="no-referrer" className="w-10 h-13 object-cover rounded-md border border-emerald-300 shadow-xs shrink-0" />
                     <div>
-                      <h4 className="font-bold text-slate-900 text-xs">Guía de Emergencias del Hogar</h4>
-                      <p className="text-[10px] text-slate-500">Formato PDF digital para urgencias domésticas</p>
+                      <h4 className="font-extrabold text-slate-900 text-xs">PLAN FAMILIAR DE EMERGENCIAS</h4>
+                      <p className="text-[10px] text-emerald-600 font-semibold">Organícense, Comuniquen, Protéjanse (Ebook PDF)</p>
                     </div>
                   </div>
                   <span className="text-[10px] bg-emerald-100 text-emerald-800 font-extrabold px-2 py-0.5 rounded-md shrink-0">

@@ -54,25 +54,25 @@ export default function App() {
         {/* Section 3: Cómo funciona */}
         <HowItWorks onOpenDemo={() => handleOpenDemo()} />
 
-        {/* Section 4: Imágenes grandes / Galería interactiva de la app */}
+        {/* Section 4: 2 Ebooks de regalo (Bonus Exclusivos + Portadas 3D) */}
+        <BonusSection onOpenCheckout={handleOpenCheckout} />
+
+        {/* Section 5: Imágenes grandes / Galería interactiva de la app */}
         <AppScreenshowcase onOpenDemo={() => handleOpenDemo()} />
 
-        {/* Section 5: Categorías disponibles */}
+        {/* Section 6: Categorías disponibles */}
         <Categories
           onOpenDemoCategory={(cat) => handleOpenDemo(cat)}
         />
 
-        {/* Section 6: Comparación */}
+        {/* Section 7: Comparación */}
         <Comparison onOpenCheckout={handleOpenCheckout} />
 
-        {/* Section 7: Testimonios */}
+        {/* Section 8: Testimonios */}
         <Testimonials />
 
-        {/* Section 8: Preguntas frecuentes */}
+        {/* Section 9: Preguntas frecuentes */}
         <Faq onOpenCheckout={handleOpenCheckout} />
-
-        {/* Section 9: 2 Ebooks de regalo + Garantía + Envío por Correo */}
-        <BonusSection onOpenCheckout={handleOpenCheckout} />
 
         {/* Section 10: Gran llamada a la acción */}
         <CtaSection onOpenCheckout={handleOpenCheckout} />

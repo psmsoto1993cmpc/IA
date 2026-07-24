@@ -16,25 +16,11 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
 
   if (!isOpen) return null;
 
+  const HOTMART_CHECKOUT_URL = 'https://pay.hotmart.com/Q106861218I?off=d5843dyq';
+
   const handleConfirmPurchase = (e: React.FormEvent) => {
     e.preventDefault();
-    setLoading(true);
-
-    setTimeout(() => {
-      setLoading(false);
-      setPurchased(true);
-
-      // Trigger Confetti Celebration!
-      try {
-        confetti({
-          particleCount: 120,
-          spread: 80,
-          origin: { y: 0.6 }
-        });
-      } catch (err) {
-        console.warn('Confetti error:', err);
-      }
-    }, 1200);
+    window.location.href = HOTMART_CHECKOUT_URL;
   };
 
   return (

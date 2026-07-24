@@ -26,8 +26,10 @@ export default function App() {
     setIsDemoOpen(true);
   };
 
+  const HOTMART_CHECKOUT_URL = 'https://pay.hotmart.com/Q106861218I?off=d5843dyq';
+
   const handleOpenCheckout = () => {
-    setIsCheckoutOpen(true);
+    window.location.href = HOTMART_CHECKOUT_URL;
   };
 
   return (

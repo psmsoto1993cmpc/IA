@@ -3,14 +3,14 @@ import { APP_SCREENS } from '../data/mockData';
 import { 
   LayoutDashboard, Bot, Scan, ListCheck, BookOpen, Bookmark, 
   CheckCircle2, Search, ArrowRight, Camera, Wrench, ShieldAlert,
-  Sparkles, Star, ChevronRight, MessageSquare, Play, Heart, Share2, Filter
+  Sparkles, Star, ChevronRight, MessageSquare, Play, Heart, Share2, Filter, Gift
 } from 'lucide-react';
 
 interface AppScreenshowcaseProps {
-  onOpenDemo: () => void;
+  onOpenFreeTrial: () => void;
 }
 
-export const AppScreenshowcase: React.FC<AppScreenshowcaseProps> = ({ onOpenDemo }) => {
+export const AppScreenshowcase: React.FC<AppScreenshowcaseProps> = ({ onOpenFreeTrial }) => {
   const [activeTab, setActiveTab] = useState(APP_SCREENS[0].id);
 
   const selectedScreen = APP_SCREENS.find((s) => s.id === activeTab) || APP_SCREENS[0];
@@ -94,11 +94,15 @@ export const AppScreenshowcase: React.FC<AppScreenshowcaseProps> = ({ onOpenDemo
               </p>
             </div>
 
-            <div className="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-800 border border-slate-700 flex items-center gap-1.5 self-start sm:self-auto">
-              <Camera className="w-3.5 h-3.5 text-blue-400" />
-              <span>Captura de Pantalla Real</span>
-            </div>
+            <button
+              onClick={onOpenFreeTrial}
+              className="px-4 py-2 rounded-xl text-xs font-bold text-slate-950 bg-yellow-400 hover:bg-yellow-300 transition-colors flex items-center gap-1.5 self-start sm:self-auto cursor-pointer shadow-md"
+            >
+              <Gift className="w-3.5 h-3.5 text-slate-950" />
+              <span>🎁 Probar Gratis 24 Horas</span>
+            </button>
           </div>
+
 
           {/* Screen Content Renderers */}
           <div className="mt-6 min-h-[420px] bg-slate-950 rounded-2xl p-4 sm:p-6 border border-slate-800/80">
@@ -253,10 +257,10 @@ export const AppScreenshowcase: React.FC<AppScreenshowcaseProps> = ({ onOpenDemo
                   </div>
 
                   <button
-                    onClick={onOpenDemo}
-                    className="w-full py-2.5 rounded-xl bg-blue-600 text-white font-bold text-xs"
+                    onClick={onOpenFreeTrial}
+                    className="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs cursor-pointer transition-colors"
                   >
-                    Ver Guía de Reemplazo
+                    Ver Guía de Reemplazo (Prueba Gratis 24H)
                   </button>
                 </div>
               </div>

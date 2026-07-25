@@ -3,11 +3,11 @@ import { Play, Sparkles, Star, ShieldCheck, ArrowRight, Zap, Camera, CheckCircle
 import appLogo from '../assets/images/app_logo_1784837719756.jpg';
 
 interface HeroProps {
-  onOpenDemo: () => void;
+  onOpenFreeTrial: () => void;
   onOpenCheckout: () => void;
 }
 
-export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onOpenCheckout }) => {
+export const Hero: React.FC<HeroProps> = ({ onOpenFreeTrial, onOpenCheckout }) => {
   const [sampleQuery, setSampleQuery] = useState('Mi lavadora no centrifuga y hace ruido al escurrir');
   const [analyzing, setAnalyzing] = useState(false);
   const [showResult, setShowResult] = useState(false);
@@ -41,33 +41,36 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onOpenCheckout }) => {
           
           {/* Main App Logo Display */}
           <div 
-            onClick={onOpenDemo}
-            className="inline-flex items-center gap-3.5 p-2.5 pr-6 bg-white rounded-2xl border border-blue-100 shadow-lg shadow-blue-500/10 hover:shadow-xl hover:scale-105 transition-all cursor-pointer group"
+            onClick={onOpenFreeTrial}
+            className="inline-flex items-center gap-3.5 p-2.5 pr-6 bg-white rounded-2xl border border-emerald-100 shadow-lg shadow-emerald-500/10 hover:shadow-xl hover:scale-105 transition-all cursor-pointer group"
           >
             <img 
               src={appLogo} 
               alt="ArreglaTodo IA Logo" 
-              className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl object-cover border border-blue-200 shadow-sm group-hover:rotate-1 transition-transform" 
+              className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl object-cover border border-emerald-200 shadow-sm group-hover:rotate-1 transition-transform" 
               referrerPolicy="no-referrer"
             />
             <div className="text-left">
               <div className="flex items-center gap-2">
                 <span className="font-heading font-extrabold text-base sm:text-lg text-slate-900">ArreglaTodo IA</span>
-                <span className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full shadow-xs">
-                  App Oficial
+                <span className="bg-gradient-to-r from-emerald-600 to-teal-600 text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full shadow-xs">
+                  Prueba 24H Gratis
                 </span>
               </div>
-              <p className="text-xs text-slate-500 font-medium">Tu asistente inteligente para reparar cualquier cosa</p>
+              <p className="text-xs text-slate-500 font-medium">Sin cobro alguno • Solo con tu correo electrónico</p>
             </div>
           </div>
 
-          {/* Top Trust Badge */}
+          {/* Top Free Trial Badge */}
           <div className="flex justify-center">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm font-semibold shadow-xs">
-              <span className="flex h-2 w-2 rounded-full bg-emerald-600 animate-ping" />
-              <Sparkles className="w-4 h-4 text-emerald-600" />
-              <span>Disponible en toda Latinoamérica por $8 USD (Pago Único)</span>
-            </div>
+            <button
+              onClick={onOpenFreeTrial}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-100/80 border border-emerald-300 text-emerald-950 text-xs sm:text-sm font-extrabold shadow-sm hover:bg-emerald-200 transition-colors cursor-pointer"
+            >
+              <span className="flex h-2.5 w-2.5 rounded-full bg-emerald-600 animate-ping" />
+              <Gift className="w-4 h-4 text-emerald-700" />
+              <span>🔥 PRUEBA GRATIS POR 24 HORAS (Sin ningún cobro • Solo con tu correo)</span>
+            </button>
           </div>
 
           {/* Main Huge Title */}
@@ -80,29 +83,32 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onOpenCheckout }) => {
 
           {/* Subtitle */}
           <p className="text-base sm:text-lg md:text-xl text-slate-600 font-normal leading-relaxed max-w-3xl mx-auto">
-            <strong className="text-slate-900 font-semibold">ArreglaTodo IA</strong> analiza tu problema en segundos y te guía paso a paso para reparar electrodomésticos, muebles, plomería, electricidad, automóviles, tecnología y mucho más.
+            <strong className="text-slate-900 font-semibold">ArreglaTodo IA</strong> analiza tu problema en segundos y te guía paso a paso para reparar electrodomésticos, muebles, plomería, electricidad, automóviles y más.
           </p>
 
           {/* CTA Buttons */}
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
-              onClick={onOpenCheckout}
-              className="w-full sm:w-auto px-8 py-4 rounded-2xl text-base sm:text-lg font-bold text-white bg-gradient-to-r from-blue-600 via-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 shadow-xl shadow-blue-600/30 hover:shadow-2xl hover:shadow-blue-600/40 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2.5 cursor-pointer"
+              onClick={onOpenFreeTrial}
+              className="w-full sm:w-auto px-8 py-4 rounded-2xl text-base sm:text-lg font-extrabold text-white bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 hover:from-emerald-500 hover:to-teal-500 shadow-xl shadow-emerald-600/30 hover:shadow-2xl hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2.5 cursor-pointer ring-2 ring-emerald-400/40"
             >
-              <span>🚀 Comprar por $8 USD</span>
+              <Gift className="w-5 h-5 text-yellow-300" />
+              <span>🎁 Probar GRATIS por 24 Horas</span>
               <ArrowRight className="w-5 h-5" />
             </button>
 
-            <a
-              href="#pantallas"
-              className="w-full sm:w-auto px-7 py-4 rounded-2xl text-base font-semibold text-slate-800 bg-white hover:bg-slate-50 border border-slate-200/90 shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2.5 cursor-pointer"
+            <button
+              onClick={onOpenCheckout}
+              className="w-full sm:w-auto px-7 py-4 rounded-2xl text-base font-bold text-slate-800 bg-white hover:bg-slate-50 border border-slate-300 shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2.5 cursor-pointer"
             >
-              <div className="w-7 h-7 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
-                <Camera className="w-3.5 h-3.5 text-blue-600" />
-              </div>
-              <span>📸 Ver Capturas Reales</span>
-            </a>
+              <span>🚀 Comprar de Por Vida ($8 USD)</span>
+            </button>
           </div>
+
+          {/* Free Trial Explicit Callout note */}
+          <p className="text-xs text-slate-500 font-medium pt-1">
+            ✨ <strong className="text-slate-800">Cero Tarjeta de Crédito Requerida:</strong> Prueba la plataforma durante 24 horas 100% gratis ingresando únicamente tu correo.
+          </p>
 
           {/* Ratings & Social Proof & Bonus Highlights */}
           <div className="pt-4 flex flex-wrap items-center justify-center gap-3 text-slate-700 text-xs sm:text-sm font-medium">
@@ -130,11 +136,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDemo, onOpenCheckout }) => {
             <span className="text-slate-300">•</span>
             <span className="inline-flex items-center gap-1 text-indigo-700 font-bold bg-indigo-50 border border-indigo-200 px-2.5 py-1 rounded-full text-xs">
               <RefreshCw className="w-3.5 h-3.5 text-indigo-600 animate-spin-slow" />
-              Actualizaciones Constantes de IA de Por Vida
+              Actualizaciones Constantes de IA
             </span>
           </div>
 
         </div>
+
 
         {/* HERO MOCKUP OF PRODUCT */}
         <div className="mt-12 md:mt-16 max-w-5xl mx-auto">

@@ -1,12 +1,13 @@
 import React, { useState } from 'react';
 import { FAQS_DATA } from '../data/mockData';
-import { ChevronDown, HelpCircle, MessageCircle } from 'lucide-react';
+import { ChevronDown, HelpCircle, MessageCircle, Gift } from 'lucide-react';
 
 interface FaqProps {
   onOpenCheckout: () => void;
+  onOpenFreeTrial?: () => void;
 }
 
-export const Faq: React.FC<FaqProps> = ({ onOpenCheckout }) => {
+export const Faq: React.FC<FaqProps> = ({ onOpenCheckout, onOpenFreeTrial }) => {
   const [openId, setOpenId] = useState<string | null>(FAQS_DATA[0].id);
 
   const toggleFaq = (id: string) => {
@@ -64,8 +65,19 @@ export const Faq: React.FC<FaqProps> = ({ onOpenCheckout }) => {
                 </button>
 
                 {isOpen && (
-                  <div className="px-5 pb-6 sm:px-6 text-slate-600 text-sm leading-relaxed border-t border-blue-100/60 pt-4 animate-in fade-in duration-200">
+                  <div className="px-5 pb-6 sm:px-6 text-slate-600 text-sm leading-relaxed border-t border-blue-100/60 pt-4 animate-in fade-in duration-200 space-y-3">
                     <p className="pl-8">{faq.answer}</p>
+                    {faq.id === 'faq-free-trial-24h' && onOpenFreeTrial && (
+                      <div className="pl-8 pt-1">
+                        <button
+                          onClick={onOpenFreeTrial}
+                          className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold text-emerald-950 bg-emerald-100 border border-emerald-300 hover:bg-emerald-200 transition-colors cursor-pointer"
+                        >
+                          <Gift className="w-4 h-4 text-emerald-700" />
+                          <span>🚀 Probar Gratis 24 Horas Ahora (https://arreglatodoia.base44.app)</span>
+                        </button>
+                      </div>
+                    )}
                   </div>
                 )}
               </div>
@@ -105,3 +117,4 @@ export const Faq: React.FC<FaqProps> = ({ onOpenCheckout }) => {
     </section>
   );
 };
+

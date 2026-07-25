@@ -271,6 +271,11 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
 
 export const FAQS_DATA: FaqItem[] = [
   {
+    id: 'faq-free-trial-24h',
+    question: '¿Puedo probar la aplicación GRATIS por 24 horas antes de comprar?',
+    answer: '¡Sí, por supuesto! Puedes probar ArreglaTodo IA totalmente GRATIS durante 24 horas sin ningún cobro ni compromiso. No requerimos tarjeta de crédito ni datos de pago; únicamente ingresas tu correo electrónico en la plataforma (https://arreglatodoia.base44.app) y accedes de inmediato a todas las funciones.'
+  },
+  {
     id: 'faq-price',
     question: '¿Cuál es el precio y hay cobros recurrentes?',
     answer: 'El precio especial de oferta es de solo $8 USD (dólares) en un pago único de por vida. No hay suscripciones mensuales ni cargos ocultos. Pagas $8 USD una sola vez y obtienes acceso permanente para siempre.'

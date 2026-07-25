@@ -1,8 +1,12 @@
 import React from 'react';
-import { Shield, FileText } from 'lucide-react';
+import { Shield, FileText, Gift } from 'lucide-react';
 import appLogo from '../assets/images/app_logo_1784837719756.jpg';
 
-export const Footer: React.FC = () => {
+interface FooterProps {
+  onOpenFreeTrial?: () => void;
+}
+
+export const Footer: React.FC<FooterProps> = ({ onOpenFreeTrial }) => {
   return (
     <footer className="bg-slate-950 text-slate-400 py-16 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -37,6 +41,14 @@ export const Footer: React.FC = () => {
           <div className="space-y-3">
             <h4 className="font-heading font-bold text-white text-sm">Navegación</h4>
             <ul className="space-y-2 text-xs">
+              {onOpenFreeTrial && (
+                <li>
+                  <button onClick={onOpenFreeTrial} className="text-emerald-400 hover:text-emerald-300 font-bold flex items-center gap-1 cursor-pointer">
+                    <Gift className="w-3.5 h-3.5" />
+                    <span>Prueba Gratis 24 Horas</span>
+                  </button>
+                </li>
+              )}
               <li><a href="#caracteristicas" className="hover:text-white transition-colors">Ventajas</a></li>
               <li><a href="#como-funciona" className="hover:text-white transition-colors">Cómo Funciona</a></li>
               <li><a href="#pantallas" className="hover:text-white transition-colors">Pantallas</a></li>
@@ -70,7 +82,7 @@ export const Footer: React.FC = () => {
           <div className="space-y-3">
             <h4 className="font-heading font-bold text-white text-sm">Soporte & Contacto</h4>
             <p className="text-xs text-slate-400">
-              ¿Tienes problemas, dudas o consultas con tu compra? Escríbenos directamente:
+              ¿Tienes problemas, dudas o consultas con tu compra o prueba gratis? Escríbenos directamente:
             </p>
             <div className="bg-slate-900 p-3 rounded-xl border border-slate-800 text-xs space-y-1">
               <a 
@@ -81,6 +93,16 @@ export const Footer: React.FC = () => {
               </a>
               <p className="text-[10px] text-emerald-400 font-semibold">Soporte técnico y atención activa 24/7</p>
             </div>
+            {onOpenFreeTrial && (
+              <a
+                href="https://arreglatodoia.base44.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[11px] text-emerald-300 hover:underline block pt-1"
+              >
+                🔗 Link de Prueba Gratis: https://arreglatodoia.base44.app
+              </a>
+            )}
           </div>
 
         </div>
@@ -89,7 +111,7 @@ export const Footer: React.FC = () => {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
           <p>© {new Date().getFullYear()} ArreglaTodo IA. Todos los derechos reservados.</p>
           <p className="flex items-center gap-1">
-            Diseñado con precisión para una máxima conversión.
+            Plataforma de prueba gratuita de 24 horas sin ningún cobro previo.
           </p>
         </div>
 
@@ -97,3 +119,4 @@ export const Footer: React.FC = () => {
     </footer>
   );
 };
+

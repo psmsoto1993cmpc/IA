@@ -1,11 +1,12 @@
 import React from 'react';
-import { ArrowRight, ShieldCheck, Sparkles, CheckCircle2, Clock, Lock } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Sparkles, CheckCircle2, Lock, Gift } from 'lucide-react';
 
 interface CtaSectionProps {
   onOpenCheckout: () => void;
+  onOpenFreeTrial: () => void;
 }
 
-export const CtaSection: React.FC<CtaSectionProps> = ({ onOpenCheckout }) => {
+export const CtaSection: React.FC<CtaSectionProps> = ({ onOpenCheckout, onOpenFreeTrial }) => {
   return (
     <section className="py-20 md:py-28 relative overflow-hidden bg-slate-900 text-white">
       {/* Decorative Glow Blobs */}
@@ -32,6 +33,25 @@ export const CtaSection: React.FC<CtaSectionProps> = ({ onOpenCheckout }) => {
         <p className="text-base sm:text-lg md:text-xl text-slate-300 font-normal max-w-2xl mx-auto leading-relaxed">
           Únete a miles de familias en toda Latinoamérica que ya no gastan una fortuna en visitas técnicas. Obtén el control total de tus reparaciones hoy mismo.
         </p>
+
+        {/* Free Trial Banner in CTA */}
+        <div className="max-w-md mx-auto bg-gradient-to-r from-emerald-950/90 to-teal-950/90 border border-emerald-500/40 rounded-2xl p-4 text-left flex items-center justify-between gap-3 shadow-lg">
+          <div className="space-y-0.5">
+            <span className="text-xs font-extrabold text-yellow-300 uppercase tracking-wide flex items-center gap-1">
+              <Gift className="w-3.5 h-3.5 text-yellow-300" />
+              Prueba Gratis por 24 Horas
+            </span>
+            <p className="text-xs text-emerald-200">
+              Sin cobro ni tarjeta. Solo con tu correo.
+            </p>
+          </div>
+          <button
+            onClick={onOpenFreeTrial}
+            className="px-4 py-2 rounded-xl text-xs font-extrabold text-slate-950 bg-yellow-400 hover:bg-yellow-300 transition-colors shrink-0 cursor-pointer shadow-md"
+          >
+            Probar Gratis →
+          </button>
+        </div>
 
         {/* Offer Box */}
         <div className="max-w-md mx-auto bg-slate-800/80 rounded-3xl p-6 sm:p-8 border border-slate-700/80 shadow-2xl space-y-6">
@@ -82,7 +102,7 @@ export const CtaSection: React.FC<CtaSectionProps> = ({ onOpenCheckout }) => {
             onClick={onOpenCheckout}
             className="w-full py-4 sm:py-5 rounded-2xl text-base sm:text-xl font-extrabold text-white bg-gradient-to-r from-blue-600 via-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 shadow-xl shadow-blue-600/40 hover:shadow-2xl hover:scale-[1.02] active:scale-100 transition-all flex items-center justify-center gap-3 cursor-pointer"
           >
-            <span>🚀 Comprar ahora</span>
+            <span>🚀 Comprar por $8 USD</span>
             <ArrowRight className="w-6 h-6" />
           </button>
 
@@ -109,3 +129,4 @@ export const CtaSection: React.FC<CtaSectionProps> = ({ onOpenCheckout }) => {
     </section>
   );
 };
+

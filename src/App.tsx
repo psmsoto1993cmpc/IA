@@ -11,22 +11,17 @@ import { Faq } from './components/Faq';
 import { BonusSection } from './components/BonusSection';
 import { CtaSection } from './components/CtaSection';
 import { Footer } from './components/Footer';
-import { DemoModal } from './components/DemoModal';
 import { CheckoutModal } from './components/CheckoutModal';
 
 export default function App() {
-  const [isDemoOpen, setIsDemoOpen] = useState(false);
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
-  const [selectedCategoryForDemo, setSelectedCategoryForDemo] = useState('General');
 
-  const handleOpenDemo = (category?: string) => {
-    if (category) {
-      setSelectedCategoryForDemo(category);
-    }
-    setIsDemoOpen(true);
-  };
-
+  const FREE_TRIAL_URL = 'https://arreglatodoia.base44.app';
   const HOTMART_CHECKOUT_URL = 'https://pay.hotmart.com/Q106861218I?off=d5843dyq';
+
+  const handleOpenFreeTrial = () => {
+    window.open(FREE_TRIAL_URL, '_blank', 'noopener,noreferrer');
+  };
 
   const handleOpenCheckout = () => {
     window.location.href = HOTMART_CHECKOUT_URL;
@@ -36,7 +31,7 @@ export default function App() {
     <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] font-sans selection:bg-blue-600 selection:text-white flex flex-col">
       {/* Sticky Header with Navigation */}
       <Header
-        onOpenDemo={() => handleOpenDemo()}
+        onOpenFreeTrial={handleOpenFreeTrial}
         onOpenCheckout={handleOpenCheckout}
       />
 
@@ -44,25 +39,25 @@ export default function App() {
       <main className="flex-1">
         {/* Hero Section */}
         <Hero
-          onOpenDemo={() => handleOpenDemo()}
+          onOpenFreeTrial={handleOpenFreeTrial}
           onOpenCheckout={handleOpenCheckout}
         />
 
         {/* Section 2: ¿Por qué elegir ArreglaTodo IA? */}
-        <Features onOpenDemo={() => handleOpenDemo()} />
+        <Features onOpenFreeTrial={handleOpenFreeTrial} />
 
         {/* Section 3: Cómo funciona */}
-        <HowItWorks onOpenDemo={() => handleOpenDemo()} />
+        <HowItWorks onOpenFreeTrial={handleOpenFreeTrial} />
 
         {/* Section 4: 2 Ebooks de regalo (Bonus Exclusivos + Portadas 3D) */}
         <BonusSection onOpenCheckout={handleOpenCheckout} />
 
         {/* Section 5: Imágenes grandes / Galería interactiva de la app */}
-        <AppScreenshowcase onOpenDemo={() => handleOpenDemo()} />
+        <AppScreenshowcase onOpenFreeTrial={handleOpenFreeTrial} />
 
         {/* Section 6: Categorías disponibles */}
         <Categories
-          onOpenDemoCategory={(cat) => handleOpenDemo(cat)}
+          onOpenFreeTrial={handleOpenFreeTrial}
         />
 
         {/* Section 7: Comparación */}
@@ -72,22 +67,14 @@ export default function App() {
         <Testimonials />
 
         {/* Section 9: Preguntas frecuentes */}
-        <Faq onOpenCheckout={handleOpenCheckout} />
+        <Faq onOpenCheckout={handleOpenCheckout} onOpenFreeTrial={handleOpenFreeTrial} />
 
         {/* Section 10: Gran llamada a la acción */}
-        <CtaSection onOpenCheckout={handleOpenCheckout} />
+        <CtaSection onOpenCheckout={handleOpenCheckout} onOpenFreeTrial={handleOpenFreeTrial} />
       </main>
 
       {/* Footer */}
-      <Footer />
-
-      {/* Interactive Modals */}
-      <DemoModal
-        isOpen={isDemoOpen}
-        onClose={() => setIsDemoOpen(false)}
-        onOpenCheckout={handleOpenCheckout}
-        initialCategory={selectedCategoryForDemo}
-      />
+      <Footer onOpenFreeTrial={handleOpenFreeTrial} />
 
       <CheckoutModal
         isOpen={isCheckoutOpen}
@@ -96,3 +83,4 @@ export default function App() {
     </div>
   );
 }
+

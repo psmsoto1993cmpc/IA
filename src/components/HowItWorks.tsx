@@ -1,12 +1,12 @@
 import React from 'react';
 import { STEPS_DATA } from '../data/mockData';
-import { MessageSquareText, Cpu, FileCheck, CheckCircle2, ArrowRight } from 'lucide-react';
+import { MessageSquareText, Cpu, FileCheck, CheckCircle2, ArrowRight, Gift } from 'lucide-react';
 
 interface HowItWorksProps {
-  onOpenDemo: () => void;
+  onOpenFreeTrial: () => void;
 }
 
-export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDemo }) => {
+export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenFreeTrial }) => {
   const getStepIcon = (iconName: string) => {
     switch (iconName) {
       case 'MessageSquareText':
@@ -87,17 +87,19 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDemo }) => {
         </div>
 
         {/* Interactive Try Button */}
-        <div className="mt-14 text-center">
-          <a
-            href="#pantallas"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm shadow-md shadow-blue-500/20 hover:shadow-lg transition-all cursor-pointer"
+        <div className="mt-14 text-center flex flex-col sm:flex-row items-center justify-center gap-4">
+          <button
+            onClick={onOpenFreeTrial}
+            className="inline-flex items-center gap-2 px-7 py-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-600/25 hover:shadow-xl transition-all cursor-pointer"
           >
-            <span>Ver imágenes reales de la aplicación</span>
+            <Gift className="w-5 h-5 text-yellow-300" />
+            <span>🎁 Probar Gratis por 24 Horas (Sin cobros, solo con tu correo)</span>
             <ArrowRight className="w-4 h-4" />
-          </a>
+          </button>
         </div>
 
       </div>
     </section>
   );
 };
+
